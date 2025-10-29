@@ -2,7 +2,7 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("**********q1************");
 
-        Book b1 = new Book("lern java",90,"Majd");
+        Book b1 = new Book("java learn",90,"Majd");
 
         System.out.println("The book name is:"+b1.getName()+" Price:"+b1.getPrice()+" The Author is "+b1.getAuthor()+"\n"
        + "Price After Discount :"+b1.getDiscount());
